@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6QSKC2eR668_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">CONTRACT HOLDER TRAINING</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="CONTRACT_HOLDER_TRAINING_ORG">
+    <organization identifier="CONTRACT_HOLDER_TRAINING_ORG">
+      <title>CONTRACT HOLDER TRAINING</title>
+      <item identifier="ESG_BOI_SCO" isvisible="true" identifierref="__6QSKC2eR668_course_id_RES">
+        <title>CONTRACT HOLDER TRAINING</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6QSKC2eR668_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5dyx42sIPLf.png" />
+      <file href="mobile/5rVfrHC62o0.png" />
+      <file href="story_content/6UebhsSBukA_44100_48_1.mp3" />
+      <file href="mobile/6dNztNyEGP0.png" />
+      <file href="mobile/5V66R3BUSht_RFFFFFF.png" />
+      <file href="mobile/5V66R3BUSht.png" />
+      <file href="mobile/5jnGF7mSLen.png" />
+      <file href="mobile/5ZGFxWQ8mGc.png" />
+      <file href="mobile/68SZ3XgSfNN_R5C2682.png" />
+      <file href="mobile/68zcNcsMq5x_X_R0D0C0C.png" />
+      <file href="mobile/68zcNcsMq5x_X.png" />
+      <file href="mobile/68zcNcsMq5x_R0D0C0C.png" />
+      <file href="mobile/68zcNcsMq5x.png" />
+      <file href="mobile/5V66R3BUSht_REE7040.png" />
+      <file href="mobile/6ENqCLUgbIU.png" />
+      <file href="mobile/5ZjGjnBCsM6.png" />
+      <file href="mobile/5Vp0m8AKeZo_REE7040.png" />
+      <file href="mobile/6Z0gBO89hBm_X_REE7040.png" />
+      <file href="mobile/68zcNcsMq5x_RFFFFFF.png" />
+      <file href="mobile/68zcNcsMq5x_X_RFFFFFF.png" />
+      <file href="mobile/5poNDPoXKdL_P_0_0_980_667.png" />
+      <file href="mobile/6o4c4oUuFqA.png" />
+      <file href="story_content/6nxGGo8e45c_44100_48_1.mp3" />
+      <file href="story_content/6kQXMEdeZ0b_44100_48_1.mp3" />
+      <file href="mobile/5uf7RIMET1v_P_0_0_1200_490.gif" />
+      <file href="mobile/6KgRcwBKQRf.gif" />
+      <file href="mobile/5spqapVUSyM.png" />
+      <file href="mobile/5V9H0znIdxX.png" />
+      <file href="mobile/62xDQo3Y2Iq.png" />
+      <file href="mobile/6Vpck1XmoCr.png" />
+      <file href="mobile/6cCV6anvJ4A.png" />
+      <file href="mobile/6IFHSyVvnaA.png" />
+      <file href="mobile/6H5bVsjopfq.png" />
+      <file href="mobile/60CJ24swJnH.png" />
+      <file href="mobile/6hZianVeRpf.png" />
+      <file href="mobile/5s3EomWZyeN.png" />
+      <file href="mobile/6CgGxJgenp4.png" />
+      <file href="mobile/5m1S2JDBbka.png" />
+      <file href="mobile/68F6MVVIEBF.gif" />
+      <file href="story_content/6f4l8572Fv3_44100_48_1.mp3" />
+      <file href="mobile/6NYFgxp6DWE_P_131_77_772_512.gif" />
+      <file href="mobile/6omAa3HUowt.png" />
+      <file href="mobile/6gnJNF3WmKT.png" />
+      <file href="mobile/6bfiZwXn41y.png" />
+      <file href="mobile/5b7aYt89EUj_FEFEFC.gif" />
+      <file href="mobile/6FYtHR0eOEu_P_0_193_1200_915.gif" />
+      <file href="mobile/69BXP1tt27V_P_48_0_1039_595.gif" />
+      <file href="mobile/6XjqmfEjehT.png" />
+      <file href="mobile/5wSXGONwHCO.png" />
+      <file href="mobile/6S3ylxuZlFV.png" />
+      <file href="mobile/6eNREMyhyOY.png" />
+      <file href="mobile/6bgJ3LjfWV2.png" />
+      <file href="story_content/65xY585XnI0_44100_48_1.mp3" />
+      <file href="mobile/6O6s1VbMW9h.png" />
+      <file href="mobile/5rMkQahAsOv.png" />
+      <file href="mobile/5W5M6poZoHc.png" />
+      <file href="mobile/5xEhWqkPhQH.png" />
+      <file href="mobile/5W5M6poZoHc_X.png" />
+      <file href="mobile/6YRzQUWqlAj.png" />
+      <file href="mobile/6O6s1VbMW9h_X.png" />
+      <file href="mobile/5haoYVsTnRV.png" />
+      <file href="mobile/6S3ylxuZlFV_X.png" />
+      <file href="mobile/6pFPgYBguGb.png" />
+      <file href="mobile/5rpphIQBs9k.png" />
+      <file href="mobile/6f1ClTha1Xc.png" />
+      <file href="mobile/5kDs3ygPgXm.png" />
+      <file href="mobile/6469I1toLKU.png" />
+      <file href="mobile/5bQnOlCKXaZ.png" />
+      <file href="story_content/6gmUONayXyp_44100_48_1.mp3" />
+      <file href="mobile/5u0hPNq3p8Z_XY.gif" />
+      <file href="mobile/5eJTF25Wshz_80_P_0_0_1884_1416.jpg" />
+      <file href="story_content/5nWLTsVNlI0_44100_48_1.mp3" />
+      <file href="story_content/5dgWSlghqwH_44100_48_1.mp3" />
+      <file href="story_content/5zGSvC4kWlC_44100_48_1.mp3" />
+      <file href="story_content/5zCZ46zFfNm_44100_48_1.mp3" />
+      <file href="mobile/5u0hPNq3p8Z_Y.gif" />
+      <file href="story_content/5bvoHIalsnr_44100_48_1.mp3" />
+      <file href="story_content/5bud5b6IiHk_captions.js" />
+      <file href="story_content/6H2FJHifBDP_44100_48_1.mp3" />
+      <file href="story_content/69Pd4BnBQZM_captions.js" />
+      <file href="mobile/6IKqIWNgElN_P_687_0_342_886.png" />
+      <file href="story_content/5Yn3SWWkdsX_44100_48_1.mp3" />
+      <file href="story_content/6Yp3oswIHxb_captions.js" />
+      <file href="story_content/6OY7pvc5mNp_44100_48_1.mp3" />
+      <file href="story_content/6rLgdTVtl4D_captions.js" />
+      <file href="story_content/6JEEfw7f418_44100_48_1.mp3" />
+      <file href="story_content/6VH9mikoJ9V_captions.js" />
+      <file href="story_content/5v4x1xW4yMk_captions.js" />
+      <file href="story_content/5jWwuxlGI1e_captions.js" />
+      <file href="story_content/5rNkI2WHAa2_captions.js" />
+      <file href="story_content/6HCt6lO0vhB_44100_48_1.mp3" />
+      <file href="story_content/5aGDJQm2Chm_captions.js" />
+      <file href="story_content/5zOES6idO8p_44100_48_1.mp3" />
+      <file href="mobile/6olaaMyY7yC.png" />
+      <file href="mobile/6aZVrmOibuG.png" />
+      <file href="mobile/6Q8HkMen51d_P_0_0_1500_1042.gif" />
+      <file href="mobile/61kIS7MTlPT_P_0_0_1500_1042.gif" />
+      <file href="mobile/5pc1I9vvfM3_P_0_0_2048_1422.png" />
+      <file href="story_content/6BPdUWRW8Bm_44100_48_1.mp3" />
+      <file href="mobile/5mYKFMhBJZp_80.jpg" />
+      <file href="mobile/5YstlBZuWBy_80.jpg" />
+      <file href="mobile/6GxPJmA7MVX_80.jpg" />
+      <file href="story_content/6jOzKtZUI1g_44100_48_1.mp3" />
+      <file href="mobile/68CpeohrGTO.png" />
+      <file href="mobile/656U0Lic12e.png" />
+      <file href="mobile/6MbITEDJanI_80.jpg" />
+      <file href="story_content/5gSEBgFraz1_44100_48_1.mp3" />
+      <file href="story_content/5h87dy45hKi_captions.js" />
+      <file href="mobile/5VSVht4sDtK_80.jpg" />
+      <file href="story_content/5lHVRriEkj0_44100_48_1.mp3" />
+      <file href="mobile/6jNU3fOi08i.png" />
+      <file href="story_content/6QmAd1vJkxO_44100_48_1.mp3" />
+      <file href="mobile/5cMUTPAdEeO.png" />
+      <file href="mobile/5t3jMDMHKaj_P_85_24_123_123.png" />
+      <file href="story_content/6NMPdaqoYYU_44100_48_1.mp3" />
+      <file href="mobile/6eJt2YoTxzF.png" />
+      <file href="mobile/5gqKVBcJsJm.png" />
+      <file href="story_content/6ZxT5YP3wHB_44100_48_1.mp3" />
+      <file href="story_content/612gpz6pLs4_captions.js" />
+      <file href="mobile/6Rg38HBtGE2.png" />
+      <file href="story_content/5djn5V2DI86_44100_48_1.mp3" />
+      <file href="mobile/6kotooZURub.png" />
+      <file href="story_content/6HTrrQhHuXs_44100_48_1.mp3" />
+      <file href="mobile/5Zcde5uHjzc.png" />
+      <file href="mobile/6GYiAmkXcp9.png" />
+      <file href="story_content/6AtLnaPBWO1_44100_48_1.mp3" />
+      <file href="story_content/6WU45X6Clpb_44100_48_1.mp3" />
+      <file href="story_content/63vGnPVRfAg_captions.js" />
+      <file href="mobile/5jYHyQjePnI.png" />
+      <file href="story_content/619OtKpTIvw_44100_48_1.mp3" />
+      <file href="story_content/6cCsLkqFkXA_44100_48_1.mp3" />
+      <file href="story_content/5vKDJYzPLi4_captions.js" />
+      <file href="mobile/5oNg3l9mafm.png" />
+      <file href="mobile/5f7DYPlgIPQ.png" />
+      <file href="mobile/5iRPTBJ1zAl_P_0_71_224_90.png" />
+      <file href="story_content/6o7QE4PQxTH_44100_48_1.mp3" />
+      <file href="mobile/5feGriwF5wr_P_45_0_213_168.png" />
+      <file href="mobile/5oZvBuSX6Sj.png" />
+      <file href="mobile/6dyw5ftS8aE.png" />
+      <file href="story_content/5WdWzx1pfHY_44100_48_1.mp3" />
+      <file href="story_content/5htgEstiyVH_captions.js" />
+      <file href="story_content/6FLfDZcyp5k_44100_48_1.mp3" />
+      <file href="story_content/5ljUWXSm9Gt_44100_48_1.mp3" />
+      <file href="mobile/6bWu830tTDE.png" />
+      <file href="mobile/6gr87XfbLww_F0F3FF_P_79_55_361_268.png" />
+      <file href="mobile/6riDsThcfwX.png" />
+      <file href="story_content/6agGfvTF5No_44100_48_1.mp3" />
+      <file href="mobile/6MgYzmWAZLw.png" />
+      <file href="mobile/61kTQfOc1gZ.png" />
+      <file href="mobile/6kq0gizscI9.png" />
+      <file href="mobile/6r6O4ZIA17x.png" />
+      <file href="story_content/5jzkn2a3pGF_44100_48_1.mp3" />
+      <file href="mobile/6M7OKSX3SKc.png" />
+      <file href="story_content/6akUco0SuQF_44100_48_1.mp3" />
+      <file href="story_content/6Yf0tGO0HQz_captions.js" />
+      <file href="story_content/5Uougu0qoHn_44100_48_1.mp3" />
+      <file href="story_content/5lIavEnB2Vk_captions.js" />
+      <file href="mobile/6AY4yTSFY0e.gif" />
+      <file href="mobile/5Ya3Mb03PO1_P_0_0_591_556.png" />
+      <file href="mobile/6FipZzjFYvi.png" />
+      <file href="mobile/5uSoH6258pf.gif" />
+      <file href="mobile/6MD8Tw7y7mC.png" />
+      <file href="mobile/5h5ullJIhd0.gif" />
+      <file href="mobile/6KlgaypO6c7_80_P_0_0_1000_624.jpg" />
+      <file href="mobile/6YWzkEoNFxy.png" />
+      <file href="mobile/6YWzkEoNFxy_XY.png" />
+      <file href="mobile/6EfEhDaPozi.png" />
+      <file href="mobile/6JEke4eI0ei_80_P_0_0_1815_1367.jpg" />
+      <file href="mobile/6MQhcm6MR3K_P_0_129_640_417.gif" />
+      <file href="story_content/5sSqCbFa5pN_44100_48_1.mp3" />
+      <file href="story_content/5mucmtM7uJW_captions.js" />
+      <file href="story_content/6jdByn6a5XK_captions.js" />
+      <file href="story_content/6Cngsx4oxFo_44100_48_1.mp3" />
+      <file href="story_content/6UmKBjx5uTo_captions.js" />
+      <file href="mobile/6hLWwUCtCvJ.gif" />
+      <file href="mobile/6SohDbqgJFT_E4ECED.gif" />
+      <file href="story_content/5dSbKkd7hY1_44100_48_1.mp3" />
+      <file href="story_content/6Deh5b8gtBZ_captions.js" />
+      <file href="story_content/6KJw0n9nlj7_44100_48_1.mp3" />
+      <file href="story_content/5isvm3JKg9l_captions.js" />
+      <file href="mobile/5olg9qa6Enr.png" />
+      <file href="mobile/6NTi6AeRwUf.gif" />
+      <file href="mobile/6h1kdKGdGYP.png" />
+      <file href="mobile/5qn7m5G886r.png" />
+      <file href="mobile/6F4Rl4WOR3a.png" />
+      <file href="mobile/5iQYP3n7zQF.png" />
+      <file href="mobile/5gRxXJ6YkA2.png" />
+      <file href="mobile/697avK3qOys.png" />
+      <file href="mobile/5ju8zOYHsHn.png" />
+      <file href="mobile/6QpFCAaG4QC.png" />
+      <file href="mobile/5oligKm4vK8.png" />
+      <file href="mobile/5oligKm4vK8_X.png" />
+      <file href="story_content/5ziZP264KSm_44100_48_1.mp3" />
+      <file href="story_content/5bMBsnApWpG_captions.js" />
+      <file href="story_content/6DS9f47HDse_44100_48_1.mp3" />
+      <file href="story_content/6Fh4JnWllrn_captions.js" />
+      <file href="story_content/5VlZseNd4Cp_44100_48_1.mp3" />
+      <file href="story_content/6RtiHjpyyVI_captions.js" />
+      <file href="mobile/6Inp20B7RYB.png" />
+      <file href="story_content/6TQO10BBsI9_44100_48_1.mp3" />
+      <file href="story_content/6098I9dfnC3_captions.js" />
+      <file href="mobile/6dS3uvXN2w9_FFFFFF.gif" />
+      <file href="story_content/690Sq41sk5r_44100_48_1.mp3" />
+      <file href="mobile/5fWoy3FTFy4_FFFFFF.gif" />
+      <file href="story_content/5aoksg2Pw5g_44100_48_1.mp3" />
+      <file href="mobile/5zRbSVV0C7F_FFFFFF.gif" />
+      <file href="story_content/6UEPzI8nPP8_44100_48_1.mp3" />
+      <file href="story_content/5qqNOnEnJcB_44100_48_1.mp3" />
+      <file href="mobile/6FdqCyoeX2I_FFFFFF.gif" />
+      <file href="story_content/6n02up4UJ4V_44100_48_1.mp3" />
+      <file href="story_content/5zoDX29KRPR_captions.js" />
+      <file href="mobile/5UuVmC0eRnw.png" />
+      <file href="mobile/5tSZf90SzYP.png" />
+      <file href="mobile/5iqnLpdkjtI.png" />
+      <file href="mobile/5xRsWks1zKi.png" />
+      <file href="mobile/6dZBTSjgabZ.png" />
+      <file href="mobile/6DQKcWF64DH.png" />
+      <file href="mobile/6JB6xOoLHIl.png" />
+      <file href="mobile/5tr4OcHAIJQ.png" />
+      <file href="mobile/6YlfjDRd79u.png" />
+      <file href="story_content/6MWQ3sVMAcG_44100_48_1.mp3" />
+      <file href="story_content/6jPUQYM5IJL_captions.js" />
+      <file href="mobile/6nuPItP9XTJ_80_P_0_36_1195_744.jpg" />
+      <file href="mobile/6iZ7G0aLpWG.png" />
+      <file href="mobile/6nuPItP9XTJ_80_P_590_203_593_744.jpg" />
+      <file href="mobile/5ubn1noUHxx.png" />
+      <file href="mobile/6nuPItP9XTJ_80_P_601_36_593_744.jpg" />
+      <file href="mobile/5eew3GcJp1u_80.jpg" />
+      <file href="mobile/6SSE2NYj8aX_M_192_192.png" />
+      <file href="mobile/67stkJAYlnd_80_P_819_181_825_1037.jpg" />
+      <file href="mobile/5oj9czR12tG.png" />
+      <file href="story_content/5V2Z0nxNq7E_44100_48_1.mp3" />
+      <file href="story_content/6LLPE1hYOg7_44100_48_1.mp3" />
+      <file href="mobile/5ZG1OgSoxhC_P_640_68_85_93.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_1185_371_65_91.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_1185_202_52_66.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_793_55_105_104.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_813_256_84_81.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_0_0_232_111.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_215_121_392_121.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_0_264_217_142.png" />
+      <file href="mobile/5ZG1OgSoxhC_P_228_364_330_170.png" />
+      <file href="story_content/5wNW7pd9RnT_44100_48_1.mp3" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape6JjdzDSkY9r.png" />
+      <file href="mobile/Shape6JqCQ3HhwwV.png" />
+      <file href="mobile/Shape6JjOvbIOTRQ.png" />
+      <file href="mobile/Shape5zr5ugU1grU.png" />
+      <file href="mobile/Shape5hJAqSLocd2.png" />
+      <file href="mobile/Shape64AWHo3NWfF.png" />
+      <file href="mobile/Shape5imnnuUJQZz.png" />
+      <file href="mobile/Shape6Bg2FnFCVTt.png" />
+      <file href="mobile/Shape6l995b0VkCI.png" />
+      <file href="mobile/Shape6fFjQSwXzTo.png" />
+      <file href="mobile/Shape5qRy7224jF8.png" />
+      <file href="mobile/Shape5dRkaj2VQlb.png" />
+      <file href="mobile/Shape6A0FZDWXmKe.png" />
+      <file href="mobile/Shape6jhbTwakvlu.png" />
+      <file href="mobile/Shape6CyEbbFQ4Un.png" />
+      <file href="mobile/Shape5x7QizC4Qkt.png" />
+      <file href="mobile/Shape6Z2159gyBBE.png" />
+      <file href="mobile/Shape6aQd42XcGnX.png" />
+      <file href="mobile/txt__default_6Cebu58B2MZ.png" />
+      <file href="mobile/txt__default_6nHFJMisVFY.png" />
+      <file href="mobile/txt__default_5ugDWJEleQO.png" />
+      <file href="mobile/txt__default_5vjRnLdslBO.png" />
+      <file href="mobile/txt__default_68GUrsMkkNE.png" />
+      <file href="mobile/txt__default_6agwLf6rM76.png" />
+      <file href="mobile/Shape6YbkfUnNOMX.png" />
+      <file href="mobile/Shape63S99dlAZX9.png" />
+      <file href="mobile/Shape6Vc93E9YPQL.png" />
+      <file href="mobile/Shape6BmX4PWqiQM.png" />
+      <file href="mobile/Shape5dVXJ7eHoLB.png" />
+      <file href="mobile/Shape6CDJ7ZIRc4h.png" />
+      <file href="mobile/Shape5oOuOM3M3YB.png" />
+      <file href="mobile/Shape69FREG8ptzU.png" />
+      <file href="mobile/Shape6BRWaiso0vS.png" />
+      <file href="mobile/Shape6UErjqMS05S.png" />
+      <file href="mobile/Shape6EcWcQ7MOLH.png" />
+      <file href="mobile/Shape6pELot3buC1.png" />
+      <file href="mobile/Shape6g9g0Z95ISa.png" />
+      <file href="mobile/Shape60ZuFQ1g3ZV.png" />
+      <file href="mobile/txt__default_6lCIZvnOunI.png" />
+      <file href="mobile/txt__default_6J0dnDDwTr1.png" />
+      <file href="mobile/txt__default_5xoPY3llhjo.png" />
+      <file href="mobile/txt__default_6bsb5aofYio.png" />
+      <file href="mobile/Shape6Nqky3EJIJv.png" />
+      <file href="mobile/Shape6qeK0ttyweu.png" />
+      <file href="mobile/Shape6nQfoX24Mzr.png" />
+      <file href="mobile/Shape6i3lSlEjvbX.png" />
+      <file href="mobile/Shape5wm3x3mmmnb.png" />
+      <file href="mobile/Shape62FvGUNfRoO.png" />
+      <file href="mobile/Shape5ipIyqj5cTK.png" />
+      <file href="mobile/Shape5W1owfyzMz6.png" />
+      <file href="mobile/Shape5XcrJB3XvzK.png" />
+      <file href="mobile/Shape5dCZvjpLODL.png" />
+      <file href="mobile/Shape5chJkCVwFo3.png" />
+      <file href="mobile/Shape6PMnkpJn5Fa.png" />
+      <file href="mobile/Shape5XUYDLy0l9w.png" />
+      <file href="mobile/Shape5zSUA42KhbS.png" />
+      <file href="mobile/Shape6oMUiHSU5T2.png" />
+      <file href="mobile/Shape5XSwJCmNxLr.png" />
+      <file href="mobile/Shape5YFr1t5LOoD.png" />
+      <file href="mobile/Shape6I2iaPJV51u.png" />
+      <file href="mobile/Shape6OAtdOke3Do.png" />
+      <file href="mobile/Shape6E7fKErcrex.png" />
+      <file href="mobile/Shape5qr5SkkLsWQ.png" />
+      <file href="mobile/Shape6e2msN8IDuR.png" />
+      <file href="mobile/Shape6kSIbPK6xJa.png" />
+      <file href="mobile/txt__default_6hwClnvCYuH.png" />
+      <file href="mobile/txt__default_6FfqqRTSWm2.png" />
+      <file href="mobile/txt__default_63zAi5Nd2NU.png" />
+      <file href="mobile/txt__default_6eBRqZEVgjh.png" />
+      <file href="mobile/txt__default_6RqQcwK4kca.png" />
+      <file href="mobile/txt__default_5ZFFg7Ezt1u.png" />
+      <file href="mobile/txt__default_6Rj2A3Fc32O.png" />
+      <file href="mobile/txt__default_69dfla0V0yp.png" />
+      <file href="mobile/txt__default_5VbFGVYaqZA.png" />
+      <file href="mobile/Shape6PBbFzgJSOG.png" />
+      <file href="mobile/Shape5s1Orh3mc1z.png" />
+      <file href="mobile/Shape5mmaUYFpjKL.png" />
+      <file href="mobile/Shape6S2721vyZRk.png" />
+      <file href="mobile/Shape6QN4Fpai9iI.png" />
+      <file href="mobile/Shape5kI6hRvlHH2.png" />
+      <file href="mobile/Shape6pVO9zTCHZi.png" />
+      <file href="mobile/Shape6MT7vWiD5A3.png" />
+      <file href="mobile/Shape5uJw60XKuWh.png" />
+      <file href="mobile/Shape5jUFjpgc3zZ.png" />
+      <file href="mobile/txt__default_6LPHyTjkNre.png" />
+      <file href="mobile/txt__default_6P0kJtofjRp.png" />
+      <file href="mobile/txt__default_5aQbe8T2LSz.png" />
+      <file href="mobile/txt__default_6UoCgrVE93B.png" />
+      <file href="mobile/txt__default_5oqCpCoawwo.png" />
+      <file href="mobile/txt__default_6o8kK65GoT2.png" />
+      <file href="mobile/txt__default_6qxrQKoI2uG.png" />
+      <file href="mobile/txt__default_6aOsxZJwKVm.png" />
+      <file href="mobile/txt__default_5x2i7rfvBJF.png" />
+      <file href="mobile/txt__default_6ANjIgQRlfI.png" />
+      <file href="mobile/txt__default_5sHfhtH7aJ4.png" />
+      <file href="mobile/txt__default_6ULmh6jVGur.png" />
+      <file href="mobile/Shape6UDL8eKZc2e.png" />
+      <file href="mobile/Shape64FGmhgwjJt.png" />
+      <file href="mobile/Shape6Vzj6p9p6lA.png" />
+      <file href="mobile/Shape6owJUhFU38O.png" />
+      <file href="mobile/Shape6EztPimCf3z.png" />
+      <file href="mobile/Shape5nWpQiW2oL4.png" />
+      <file href="mobile/Shape6XsxPZczTyl.png" />
+      <file href="mobile/Shape5XkiiSoL0fd.png" />
+      <file href="mobile/Shape6EC1iRIhT6H.png" />
+      <file href="mobile/Shape6qUuV9hdVQQ.png" />
+      <file href="mobile/Shape6OkcCFXRYex.png" />
+      <file href="mobile/Shape6g8MHwJUXzs.png" />
+      <file href="mobile/Shape5kNH2kh0S0d.png" />
+      <file href="mobile/Shape5r8BDFlc5k8.png" />
+      <file href="mobile/Shape66ru1WKsIwL.png" />
+      <file href="mobile/Shape6iGlfShJ3cU.png" />
+      <file href="mobile/Shape6Hl2gc0Bge0.png" />
+      <file href="mobile/Shape5UnSz0RTbKc.png" />
+      <file href="mobile/Shape6kCGSSHmLL8.png" />
+      <file href="mobile/Shape6cCKkbC8KYl.png" />
+      <file href="mobile/Shape5zCJ2cO0Xsm.png" />
+      <file href="mobile/Shape5xuwkQaq4iN.png" />
+      <file href="mobile/Shape66KyNR9QWe0.png" />
+      <file href="mobile/Shape6rXklNG5E22.png" />
+      <file href="mobile/Shape68qZc8wrarO.png" />
+      <file href="mobile/Shape5Xx8LhppH5v.png" />
+      <file href="mobile/Shape5mtOQMvcYLT.png" />
+      <file href="mobile/Shape6GXeSiz5EXZ.png" />
+      <file href="mobile/Shape61ZgUgRQMxo.png" />
+      <file href="mobile/Shape5XlbQ5KYKmw.png" />
+      <file href="mobile/Shape5mFsoiBPQj6.png" />
+      <file href="mobile/Shape5wJQTc7YNWp.png" />
+      <file href="mobile/Shape5omczpva8US.png" />
+      <file href="mobile/Shape5iA5foA7c3B.png" />
+      <file href="mobile/Shape6EopqNauCn9.png" />
+      <file href="mobile/Shape6fMJco3orHd.png" />
+      <file href="mobile/Shape63lYfUh96g6.png" />
+      <file href="mobile/txt__default_5W0uuycFzjJ.png" />
+      <file href="mobile/txt__default_61YB5xWWwrV.png" />
+      <file href="mobile/txt__default_63ZjwuEpTbQ.png" />
+      <file href="mobile/txt__default_63b3AakvUaT.png" />
+      <file href="mobile/Shape605CCmtyyOu.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5d0hVpzy43q.js" />
+      <file href="html5/data/js/5dc4ZfFL2CP.js" />
+      <file href="html5/data/js/5dze58oKnqb.js" />
+      <file href="html5/data/js/5f7SbKxnCMK.js" />
+      <file href="html5/data/js/5hufG3MymuQ.js" />
+      <file href="html5/data/js/5mzeVVvFQ3U.js" />
+      <file href="html5/data/js/5qpJOhLEwfU.js" />
+      <file href="html5/data/js/5sGvhbJme4t.js" />
+      <file href="html5/data/js/5uEbxcpmqJM.js" />
+      <file href="html5/data/js/5uzkD9nBX0E.js" />
+      <file href="html5/data/js/5wlLFA7bwZw.js" />
+      <file href="html5/data/js/5XtpTmbGWBO.js" />
+      <file href="html5/data/js/5ySWCJDSj6N.js" />
+      <file href="html5/data/js/5zt3s0eqO5o.js" />
+      <file href="html5/data/js/61BvvzBgT3I.js" />
+      <file href="html5/data/js/62hSqSyVDYG.js" />
+      <file href="html5/data/js/62ZfmWes6Hg.js" />
+      <file href="html5/data/js/63C7BnqOneK.js" />
+      <file href="html5/data/js/64vHhxaM9av.js" />
+      <file href="html5/data/js/66jFxdAPVtT.js" />
+      <file href="html5/data/js/66K4Ap7bntu.js" />
+      <file href="html5/data/js/6abs9myTlvf.js" />
+      <file href="html5/data/js/6au5KiXEe43.js" />
+      <file href="html5/data/js/6eozBoSE6v0.js" />
+      <file href="html5/data/js/6FBDwqSukHT.js" />
+      <file href="html5/data/js/6IRpPHK6ejD.js" />
+      <file href="html5/data/js/6iZcEy0jpmz.js" />
+      <file href="html5/data/js/6JOEi5RgXzh.js" />
+      <file href="html5/data/js/6JQGmsyyJgE.js" />
+      <file href="html5/data/js/6KqwBVoGcQf.js" />
+      <file href="html5/data/js/6MF4SOcD5S5.js" />
+      <file href="html5/data/js/6nIMpR2XeRx.js" />
+      <file href="html5/data/js/6NQPEejlWQo.js" />
+      <file href="html5/data/js/6P7Q1iVBeIv.js" />
+      <file href="html5/data/js/6Q5KI7YQM7x.js" />
+      <file href="html5/data/js/6qEPTN4AFCU.js" />
+      <file href="html5/data/js/6Sq3Ek7tM7X.js" />
+      <file href="html5/data/js/6UvEQCRd4AS.js" />
+      <file href="html5/data/js/6VioYVh8Y3S.js" />
+      <file href="html5/data/js/6WOGNEc8xOR.js" />
+      <file href="html5/data/js/6Yi0WjptyVt.js" />
+      <file href="html5/data/js/6ZfyfhT1Nxa.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
